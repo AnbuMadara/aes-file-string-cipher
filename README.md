@@ -14,3 +14,14 @@ While experimenting with symmetric encryption scripts, losing an encryption keyâ
 1. Install the required dependency:
    ```bash
    pip install -r requirements.txt
+   ```
+2. Run the tool:
+   ```bash
+   python cipher.py
+   ```
+3. Follow the interactive prompts to choose `file` or `string`, then `encrypt` or `decrypt`.
+
+## Security Notes (Educational Scope)
+This script is designed strictly for learning symmetric cipher mechanics:
+- **Hardcoded Key & Static Counter:** The current implementation uses a static key and default counter initialization for demonstration. In production environments, keys should be loaded from secure environment variables or vaults, and a unique cryptographic `nonce` must be generated per encryption operation.
+- **Backup First:** Because file operations modify data in-place, always test on isolated dummy files.
