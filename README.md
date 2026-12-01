@@ -1,16 +1,16 @@
 # AES File & String Cipher 🔐
 
-Your smart translator to encrypt and decrypt files and strings using Python and `PyCryptodome`.
+A Python command-line utility built with `PyCryptodome` to encrypt and decrypt individual files and text strings using symmetric AES-CTR encryption.
 
 ## Why I Built This
-While experimenting with symmetric encryption scripts, losing an encryption key—and consequently losing access to the encrypted files—demonstrated firsthand why **key management**, **unique nonces**, and **safe decryption workflows** are just as critical as the encryption algorithm itself. This repository documents the implementation of a clean, reversible encryption and decryption utility for educational purposes.
+While experimenting with symmetric encryption scripts, losing an encryption key—and consequently losing access to the encrypted files—demonstrated firsthand why **key management**, **unique nonces**, and **safe decryption workflows** are just as critical as the encryption algorithm itself. This repository documents a clean, linear implementation of an encryption/decryption CLI tool built to practice file stream manipulation (`r+b`) and hex encoding.
 
 ## Features
-- Encrypt and decrypt individual files or entire directories.
-- Encrypt and decrypt raw text strings directly from the CLI.
-- Built with `PyCryptodome` (`AES-CTR`).
+- **File Encryption & Decryption:** Performs in-place 16-byte chunk encryption and decryption on target files.
+- **String Encryption & Decryption:** Encrypts raw UTF-8 strings into hex-encoded ciphertext and reverses them back to plaintext.
+- **Built with `PyCryptodome`:** Uses `AES.MODE_CTR` with a 128-bit counter.
 
 ## Setup & Usage
-1. Install the required library:
+1. Install the required dependency:
    ```bash
-   pip install pycryptodome
+   pip install -r requirements.txt
